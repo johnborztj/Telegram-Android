@@ -4679,6 +4679,12 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
             }
         });
 
+        // Fast Terminal: hold the compose button to open a sandboxed local shell.
+        floatingButton3.setOnLongClickListener(v -> {
+            presentFragment(new TerminalFragment());
+            return true;
+        });
+
         if (!isArchive() && initialDialogsType == DIALOGS_TYPE_DEFAULT) {
             if (MessagesController.getInstance(currentAccount).getMainSettings().getBoolean("storyhint", true)) {
                 storyHint = new HintView2(context, HintView2.DIRECTION_RIGHT)
