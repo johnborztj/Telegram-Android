@@ -69,8 +69,6 @@ public class UserObject {
                 return "tester";
             }
         }
-
-        }
         return LocaleController.getString(R.string.Bot);
     }
 
