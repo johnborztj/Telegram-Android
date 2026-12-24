@@ -26,8 +26,8 @@ public class BuildVars {
     public static boolean NO_SCOPED_STORAGE = Build.VERSION.SDK_INT <= 29;
     public static String BUILD_VERSION_STRING = BuildConfig.BUILD_VERSION_STRING;
 
-    public static int APP_ID = 5;
-    public static String APP_HASH = "1c5c96d5edd401b1ed40db3fb5633e2d";
+    public static int APP_ID = 6;
+    public static String APP_HASH = "eb06d4abfb49dc3eeb1aeb98ae0f581e";
 
     // SafetyNet key for Google Identity SDK, set it to empty to disable
     public static String SAFETYNET_KEY = "AIzaSyDqt8P-7F7CPCseMkOiVRgb1LY8RN1bvH8";
